@@ -1,1 +1,1 @@
-本仓库提供 FlowTrajectory 联合轨迹预测模型的训练与消融实验代码及实验记录，供复现和核对报告结果。
+This repo is for review and check the model structure, training, ablation experiment and validation data of Flowtrajectory.
