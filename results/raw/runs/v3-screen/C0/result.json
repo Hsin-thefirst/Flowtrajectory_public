@@ -1,0 +1,6 @@
+{
+  "step": 5000,
+  "best_dev_minFDE": 1.824272212521637,
+  "config_hash": "919c5dd2784f3f43850216260168f82f4783cb884985bf7693ae626b40ab4bc6",
+  "peak_gpu_bytes": 2804420096
+}

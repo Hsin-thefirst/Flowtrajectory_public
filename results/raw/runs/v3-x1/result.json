@@ -1,0 +1,37 @@
+{
+  "split": "train",
+  "seed": 619,
+  "scenes": 4165,
+  "scored_actors": 16106,
+  "note": "Fixed linear bases and raw coefficient units. Noise gains assume unit SD per independent coefficient. Reconstruction uses full-future fits for this diagnostic only.",
+  "results": {
+    "position_fixed_hermite": {
+      "least_squares_reconstruction_ADE_m": 0.046390813607852466,
+      "least_squares_reconstruction_FDE_m": 0.2086016291186518,
+      "path_noise_gain_per_axis": 0.8659600885722158,
+      "endpoint_noise_gain_per_axis": 1.0,
+      "condition_number": 1.800620801051369
+    },
+    "piecewise_velocity": {
+      "least_squares_reconstruction_ADE_m": 0.05067684551657997,
+      "least_squares_reconstruction_FDE_m": 0.21683113176585356,
+      "path_noise_gain_per_axis": 1.6985287751463027,
+      "endpoint_noise_gain_per_axis": 2.449489742783178,
+      "condition_number": 12.614309787550555
+    },
+    "piecewise_acceleration": {
+      "least_squares_reconstruction_ADE_m": 0.04735391447593624,
+      "least_squares_reconstruction_FDE_m": 0.09138210077679924,
+      "path_noise_gain_per_axis": 4.284759717105889,
+      "endpoint_noise_gain_per_axis": 8.455767262643882,
+      "condition_number": 127.54235310488154
+    },
+    "endpoint_shape": {
+      "least_squares_reconstruction_ADE_m": 0.04639081360785273,
+      "least_squares_reconstruction_FDE_m": 0.2086016291186634,
+      "path_noise_gain_per_axis": 1.0159698796205998,
+      "endpoint_noise_gain_per_axis": 1.0,
+      "condition_number": 5.168607232910678
+    }
+  }
+}

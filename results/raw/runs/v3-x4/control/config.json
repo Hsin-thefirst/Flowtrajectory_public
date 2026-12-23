@@ -1,0 +1,23 @@
+{
+  "arm": "A00",
+  "seed": 19,
+  "formal": false,
+  "loop": false,
+  "initialization": "from scratch; fixed inherited train-derived residual scale",
+  "updates": 25000,
+  "proposal_steps": 5000,
+  "terminal_active_from": 5001,
+  "source_revision": "93f5f96835a2af2535bec86d24d5ebd6c3be3d90ddd4b728a3be3668df8dc899",
+  "peak_lr": 0.0003,
+  "warmup": 1000,
+  "min_lr": 1e-05,
+  "batch": 64,
+  "micro": 4,
+  "track_keyed_eval_noise_scale": 0.0,
+  "gate": false,
+  "qk_norm": false,
+  "ffn": "GELU-768",
+  "trainable": 9768593,
+  "nfe": 4,
+  "config_hash": "4141f7bd43bf922d90b3b851e803e25c20d45b08e62c2dfd428e0c19b6385220"
+}

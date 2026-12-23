@@ -1,0 +1,21 @@
+{
+  "selection": "G1",
+  "joint_minFDE": {
+    "A00": 1.985271094373169,
+    "A01": 1.9138450067190707,
+    "G1": 1.910450030268938,
+    "A01G1": 1.8864940499562641
+  },
+  "combo_gain_over_G1": 0.023955980312673986,
+  "paired_ci95": [
+    -0.007451107982380622,
+    0.05352060258780948
+  ],
+  "combo_actorMR_gain_pp": 0.5807134412488445,
+  "rule": "Combination must improve minFDE by \u22650.03 m vs G1 with paired CI above zero and \u22640.5 pp ActorMR regression. Otherwise use G1.",
+  "primary_seeds": [
+    19,
+    42,
+    73
+  ]
+}

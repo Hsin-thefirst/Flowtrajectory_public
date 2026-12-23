@@ -1,0 +1,12 @@
+{
+  "preset": "base",
+  "screening_winners": [
+    "refiner",
+    "refiner",
+    "flow"
+  ],
+  "advancing": [
+    "refiner",
+    "flow"
+  ]
+}

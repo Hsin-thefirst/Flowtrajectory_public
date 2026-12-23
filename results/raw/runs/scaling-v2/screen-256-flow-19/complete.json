@@ -1,0 +1,32 @@
+{
+  "config": {
+    "preset": "256",
+    "variant": "flow",
+    "seed": 19,
+    "sample_budget": 32768,
+    "archive": "data/av2/train.tar",
+    "train_scenes": 199908,
+    "effective_batch": 64,
+    "micro": 16,
+    "terminal": 1,
+    "noise": 0.0
+  },
+  "steps": 512,
+  "params": 1931540,
+  "best_dev_minFDE": 4.7685672599236435,
+  "seconds": 117.57567833600001,
+  "last_dev": {
+    "minFDE": 4.7685672599236435,
+    "minADE": 2.066050300728373,
+    "ADE_at_minFDE": 2.1203678212102863,
+    "actorMR": 0.5106014382510053,
+    "top1_FDE": 7.304504563595925,
+    "Brier_at_minFDE": 5.421966177819013
+  },
+  "turn_outside": 1.0,
+  "progress_mae": 5.488985593134733,
+  "latency_ms_p50": 6.106363500066436,
+  "latency_ms_p95": 27.891177749938834,
+  "nfe": 4,
+  "seen": 32768
+}

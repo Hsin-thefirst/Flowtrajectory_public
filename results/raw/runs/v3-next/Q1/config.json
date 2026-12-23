@@ -1,0 +1,29 @@
+{
+  "arm": "Q1",
+  "anchor": "runs/scaling-v2/formal-base-refiner-19/best.pt",
+  "parent_epoch": 39,
+  "seed": 19,
+  "updates": 5000,
+  "source_revision": "fa343a8b8f81204fc5f0769e720b45ddaadacf11b575b41040b8db0b89197da0",
+  "learning_rate": 0.0001,
+  "optimizer": "fresh AdamW",
+  "batch": 64,
+  "micro": 4,
+  "temperature": 0.03,
+  "track_keyed_eval_noise_scale": 0.0,
+  "terminal_active_from": 1,
+  "fm_active": false,
+  "scored_dynamic_context": false,
+  "actor_aux_weight": 0.0,
+  "gate": false,
+  "refresh": true,
+  "refresh_consumer_calls": [
+    2,
+    3,
+    4
+  ],
+  "trainable": 9768593,
+  "total": 9768593,
+  "nfe": 4,
+  "config_hash": "afbcb20e078de4f8d58f4d44a564db2171c7903b9812a6b7bbc4b4d9e128cdb3"
+}

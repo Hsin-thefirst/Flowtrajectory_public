@@ -1,0 +1,7 @@
+{
+  "train_seconds": 24361.202584881103,
+  "step": 25000,
+  "best_dev_minFDE": 1.9464862508513705,
+  "config_hash": "4141f7bd43bf922d90b3b851e803e25c20d45b08e62c2dfd428e0c19b6385220",
+  "peak_gpu_bytes": 2806646272
+}

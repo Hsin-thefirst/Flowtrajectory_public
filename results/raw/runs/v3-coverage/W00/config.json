@@ -1,0 +1,20 @@
+{
+  "arm": "W00",
+  "seed": 19,
+  "initialization": "from scratch; fixed inherited train-derived residual scale",
+  "updates": 25000,
+  "proposal_steps": 5000,
+  "terminal_active_from": 5001,
+  "source_revision": "9ea1760fd6f806f5438c2db60f40869e531a1082da752069b18a92b64f0c94ea",
+  "peak_lr": 0.0003,
+  "warmup": 1000,
+  "min_lr": 1e-05,
+  "batch": 64,
+  "micro": 4,
+  "track_keyed_eval_noise_scale": 0.0,
+  "actor_aux_weight": 0.0,
+  "mode_attention": false,
+  "trainable": 9768593,
+  "nfe": 4,
+  "config_hash": "c58855e188f1c499125e4a6943c789fef69588ccc117392d9b5598ffca5bab4a"
+}

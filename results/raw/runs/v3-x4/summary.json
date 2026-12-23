@@ -1,0 +1,66 @@
+{
+  "parent": "A00",
+  "arms": {
+    "control": {
+      "metrics": {
+        "minFDE": 1.9464862508513705,
+        "minADE": 0.9056075293110126,
+        "ADE_at_minFDE": 0.9512320082800156,
+        "actorMR": 0.2883714777546055,
+        "top1_FDE": 4.14029358458154,
+        "Brier_at_minFDE": 2.6184707868285253
+      },
+      "p50_ms": 16.045173164457083,
+      "p95_ms": 16.78746580146253,
+      "checkpoint_step": 25000,
+      "train_peak_bytes": 2806646272,
+      "last_training_session_seconds": 24361.202584881103,
+      "parameters": 9768593,
+      "proposal_minFDE_m": 1.9950823025578925,
+      "scene_block_relative_change": [
+        0.6547094484837637,
+        0.3571305014407566,
+        0.2958017740105484,
+        0.23505318149094848
+      ],
+      "nearby_joint_minFDE_m": 1.9156529460594938
+    },
+    "loop": {
+      "metrics": {
+        "minFDE": 1.965347122791864,
+        "minADE": 0.9192024935725607,
+        "ADE_at_minFDE": 0.9646189360826815,
+        "actorMR": 0.2889327408376934,
+        "top1_FDE": 4.189544627186702,
+        "Brier_at_minFDE": 2.632908205253308
+      },
+      "p50_ms": 14.961935579776764,
+      "p95_ms": 16.48230394348502,
+      "checkpoint_step": 25000,
+      "train_peak_bytes": 2785273344,
+      "last_training_session_seconds": 26104.43454330787,
+      "parameters": 8581649,
+      "proposal_minFDE_m": 2.003199500206406,
+      "scene_block_relative_change": [
+        0.4918147376997686,
+        0.3491279736676051,
+        0.2682672779928471,
+        0.2495763656502722
+      ],
+      "nearby_joint_minFDE_m": 1.9331729190305686
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "dev_scenes": 4165,
+  "nearby_scenes": 3524,
+  "nearby_distance_m": 10,
+  "minFDE_gain_m": -0.01886087194049344,
+  "paired_ci95_m": [
+    -0.04914826614258974,
+    0.010699884983457114
+  ],
+  "actor_miss_regression_pp": 0.05612630830878685,
+  "parameter_reduction": 0.12150613706600322,
+  "advance_geometry": false,
+  "advance_compression": false
+}

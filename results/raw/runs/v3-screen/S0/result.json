@@ -1,0 +1,8 @@
+{
+  "arm": "S0",
+  "updates": 5000,
+  "best_dev_top1": 3.9629740715026855,
+  "train_scenes": 4165,
+  "dev_scenes": 4165,
+  "temperature_m": null
+}

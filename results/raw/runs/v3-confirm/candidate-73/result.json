@@ -1,0 +1,15 @@
+{
+  "step": 124960,
+  "best_dev_minFDE": 1.7222020386406283,
+  "config_hash": "53a9c0af2d6c094228a7cbb860185bc4c2c260d7766e76db02f28320392201c6",
+  "peak_gpu_bytes": 2949568512,
+  "selected_step": 124960,
+  "full": {
+    "minFDE": 1.7641303247745843,
+    "minADE": 0.8036268581787569,
+    "ADE_at_minFDE": 0.8406812392623342,
+    "actorMR": 0.25159160167468425,
+    "top1_FDE": 3.7178062573309356,
+    "Brier_at_minFDE": 2.443305509146145
+  }
+}

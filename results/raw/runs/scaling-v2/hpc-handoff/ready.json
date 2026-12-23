@@ -1,0 +1,7 @@
+{
+  "completed_epochs": 18,
+  "step": 56864,
+  "sample_offset": 40448,
+  "checkpoint": "runs/scaling-v2/formal-base-refiner-19/latest.pt",
+  "archive": "runs/scaling-v2/hpc-handoff/flowtrajectory-base-refiner-step-56864.tar"
+}

@@ -1,0 +1,7 @@
+{"time": "2026-12-04T16:49:39+0800", "event": "legacy_baseline", "scenes": 24988, "means": [[3.839293788588985, 1.667440788033525, 1.7367122525497447, 0.4947607305220817, 7.005105859289765, 4.458729963885014], [3.4663250124097176, 1.498849010501401, 1.5424985102349058, 0.44212933121660847, 6.484550006666322, 4.098499551538288]], "dev": 4165, "confirmation": 4165}
+{"time": "2026-12-04T16:52:51+0800", "event": "arm_complete", "seed": 19, "terminal": 0, "selected_scale": 0.0}
+{"time": "2026-12-04T16:54:46+0800", "event": "arm_complete", "seed": 19, "terminal": 1, "selected_scale": 0.0}
+{"time": "2026-12-04T16:55:47+0800", "event": "arm_complete", "seed": 42, "terminal": 0, "selected_scale": 0.0}
+{"time": "2026-12-04T16:56:55+0800", "event": "arm_complete", "seed": 42, "terminal": 1, "selected_scale": 0.0}
+{"time": "2026-12-04T16:57:51+0800", "event": "arm_complete", "seed": 73, "terminal": 0, "selected_scale": 0.0}
+{"time": "2026-12-04T16:58:59+0800", "event": "arm_complete", "seed": 73, "terminal": 1, "selected_scale": 0.0}

@@ -1,0 +1,69 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch_version": "2.12.1+cu130",
+  "torch_cuda": "13.0",
+  "revision": "workspace source snapshot in source.tar",
+  "micro": 4,
+  "accumulation": 16,
+  "profiles": [
+    {
+      "micro": 2,
+      "kind": "typical",
+      "actors": 23,
+      "seconds": 0.08784721200004242,
+      "peak_bytes": 649217024,
+      "scenes_per_s": 22.7668010681891,
+      "ok": true
+    },
+    {
+      "micro": 2,
+      "kind": "crowded",
+      "actors": 29,
+      "seconds": 0.07385552899995673,
+      "peak_bytes": 769858048,
+      "scenes_per_s": 27.0798953995871,
+      "ok": true
+    },
+    {
+      "micro": 4,
+      "kind": "typical",
+      "actors": 23,
+      "seconds": 0.13390041000002384,
+      "peak_bytes": 1148135936,
+      "scenes_per_s": 29.87294811120659,
+      "ok": true
+    },
+    {
+      "micro": 4,
+      "kind": "crowded",
+      "actors": 29,
+      "seconds": 0.1279005359999701,
+      "peak_bytes": 1390529536,
+      "scenes_per_s": 31.274302087373076,
+      "ok": true
+    }
+  ],
+  "base_parameters": {
+    "history": 38592,
+    "actor_type": 1920,
+    "pose": 960,
+    "motion": 37824,
+    "map_embed": 40896,
+    "lane_type": 768,
+    "history_blocks": 1334592,
+    "map_blocks": 889728,
+    "scene_blocks": 2373888,
+    "proposal_blocks": 1186944,
+    "future_blocks": 3555648,
+    "propose": 39372,
+    "field_embed": 38016,
+    "time": 37824,
+    "velocity": 386,
+    "tangent": 38210,
+    "score_actor": 76608,
+    "score": 74113,
+    "direct_parameters": 2304
+  },
+  "total_base_parameters": 9768593,
+  "starting_free_bytes": 15817768960
+}

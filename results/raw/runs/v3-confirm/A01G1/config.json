@@ -1,0 +1,22 @@
+{
+  "arm": "A01G1",
+  "seed": 19,
+  "formal": false,
+  "initialization": "from scratch; fixed inherited train-derived residual scale",
+  "updates": 25000,
+  "proposal_steps": 5000,
+  "terminal_active_from": 5001,
+  "source_revision": "4f8c1d939a8d7ac21a8bc2261bff4db97009bc534b83ddf8daba2ca0c1fb24b2",
+  "peak_lr": 0.0003,
+  "warmup": 1000,
+  "min_lr": 1e-05,
+  "batch": 64,
+  "micro": 4,
+  "track_keyed_eval_noise_scale": 0.0,
+  "gate": false,
+  "qk_norm": true,
+  "ffn": "SwiGLU-512",
+  "trainable": 9772177,
+  "nfe": 4,
+  "config_hash": "71127a26d4690c7b00236b750e401f334774cf7fb76301b923b657979d1d4d4e"
+}

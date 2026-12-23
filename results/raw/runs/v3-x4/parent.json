@@ -1,0 +1,15 @@
+{
+  "arm": "A00",
+  "screened_candidate": "G1",
+  "gains_m": [
+    -0.009953790167542048,
+    0.018069101058727412,
+    -0.0003850809673927694
+  ],
+  "actor_miss_regression_pp": [
+    -0.3863637900081119,
+    -0.1267498287970318,
+    -0.2344978291739741
+  ],
+  "rule": "Candidate if mean gain >= 0.03 m, positive in all three seeds, and each ActorMR regression <= 0.5 pp; otherwise A00."
+}

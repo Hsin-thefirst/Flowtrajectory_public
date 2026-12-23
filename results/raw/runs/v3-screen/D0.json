@@ -1,0 +1,65 @@
+{
+  "parent_epoch": 39,
+  "parent_step": 121836,
+  "config": {
+    "preset": "base",
+    "variant": "refiner",
+    "seed": 19,
+    "sample_budget": 199908,
+    "archive": "data/av2/train.tar",
+    "train_scenes": 199908,
+    "effective_batch": 64,
+    "micro": 4,
+    "terminal": 1,
+    "noise": 0.0
+  },
+  "schedule": {
+    "epochs": 40,
+    "total_steps": 124960,
+    "peak_lr": 0.0003,
+    "min_lr": 1e-05,
+    "warmup_steps": 1000,
+    "proposal_steps": 15620,
+    "flow_steps": 15620
+  },
+  "scale": [
+    [
+      0.05000000074505806
+    ],
+    [
+      0.11570707708597183
+    ],
+    [
+      0.21650931239128113
+    ],
+    [
+      0.34552744030952454
+    ],
+    [
+      0.5015522241592407
+    ],
+    [
+      0.6612380146980286
+    ]
+  ],
+  "refresh": false,
+  "refresh_consumer_calls": [],
+  "full": {
+    "minFDE": 1.7642650980753312,
+    "minADE": 0.8080915254990972,
+    "ADE_at_minFDE": 0.8471436161291923,
+    "actorMR": 0.25453708240410816,
+    "top1_FDE": 3.727522844755182,
+    "Brier_at_minFDE": 2.442241248376077
+  },
+  "mean_abs_reproduction_delta": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "v2_fm_updates": 0,
+  "v2_terminal_updates": 109340
+}
