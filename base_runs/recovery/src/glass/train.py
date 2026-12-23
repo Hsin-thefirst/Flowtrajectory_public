@@ -203,7 +203,7 @@ def main():
         raise ValueError('AV2 archives or validation order changed')
     if len(set(dev)) != 4165 or len(dev) != 4165 or not set(dev) <= set(range(len(val))):
         raise ValueError('Unexpected development split')
-    if train.scene_ids != load(Path('runs/v3-screen/training-scene-order.pt')):
+    if train.scene_ids != load(Path('runs/t3-screen/training-scene-order.pt')):
         raise ValueError('Training order changed')
     if not set(train.scene_ids).isdisjoint(val.scene_ids):
         raise ValueError('Train/validation overlap')

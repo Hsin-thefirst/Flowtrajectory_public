@@ -206,7 +206,7 @@ def main():
     if len(dev) != 4165 or len(set(dev)) != 4165 or not set(dev) <= set(range(len(val))):
         raise ValueError("Unexpected development split")
     manifest = Path("runs/terminal-v1/baseline.pt")
-    order = Path("runs/v3-screen/training-scene-order.pt")
+    order = Path("runs/t3-screen/training-scene-order.pt")
     if manifest.exists() and val.scene_ids != load(manifest)["scenes"]:
         raise ValueError("Validation scene order changed")
     if order.exists() and train.scene_ids != load(order):

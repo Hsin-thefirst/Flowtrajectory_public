@@ -4,7 +4,7 @@ import torch
 from torch import nn
 
 from model import mlp
-from model_v2 import Block, FutureBlock
+from model_t2 import Block, FutureBlock
 from .sampler import sample
 
 KNOTS = 12

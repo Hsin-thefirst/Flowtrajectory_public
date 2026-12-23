@@ -13,10 +13,10 @@ import scale_experiment as scaling
 from av2_data import Scenarios
 from experiment import ROOT as E1, atomic, load, save_json
 from model import world_errors
-from model_v2 import Attention, Block, FutureBlock, StructuredFlow
+from model_t2 import Attention, Block, FutureBlock, StructuredFlow
 
-CAPACITY = Path("runs/scaling-v2")
-ROOT = Path("runs/components-v2")
+CAPACITY = Path("runs/scaling-t2")
+ROOT = Path("runs/components-t2")
 GRID = np.arange(65, dtype=np.float32) * 4.0
 
 

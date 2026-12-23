@@ -25,10 +25,10 @@ from experiment import (
     save_json,
 )
 from model import JointFlow, world_errors
-from model_v2 import StructuredFlow
+from model_t2 import StructuredFlow
 from train import move
 
-ROOT = Path("runs/scaling-v2")
+ROOT = Path("runs/scaling-t2")
 BATCH = 64
 CHECKPOINT_INTERVAL = 32
 
@@ -411,7 +411,7 @@ def main():
             with tarfile.open(fileobj=files, mode="w") as tar:
                 for name in (
                     "model.py",
-                    "model_v2.py",
+                    "model_t2.py",
                     "av2_data.py",
                     "train.py",
                     "experiment.py",
